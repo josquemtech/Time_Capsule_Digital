@@ -1,0 +1,9 @@
+# Tempora — accès via Laragon
+# Apache sert de proxy vers le serveur Next.js local.
+DirectoryIndex disabled
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^index\.html$ http://127.0.0.1:3001/ [P,QSA,L]
+  RewriteRule ^(.*)$ http://127.0.0.1:3001/$1 [P,QSA,L]
+</IfModule>

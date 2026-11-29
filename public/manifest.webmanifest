@@ -1,0 +1,40 @@
+{
+  "name": "Tempora — Time Capsule Digital",
+  "short_name": "Tempora",
+  "description": "Scellez photos, lettres, voix et musiques jusqu'à une date choisie. Un observatoire privé, dans votre navigateur.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "categories": ["lifestyle", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Sceller une capsule",
+      "short_name": "Sceller",
+      "url": "/creer"
+    },
+    {
+      "name": "La ligne du temps",
+      "short_name": "Timeline",
+      "url": "/timeline"
+    }
+  ]
+}
