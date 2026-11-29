@@ -13,6 +13,7 @@ import {
 } from "@/lib/storage";
 import type { Capsule, Notice, ThemeMode } from "@/lib/types";
 import { isOpen } from "@/lib/time";
+import { newId } from "@/lib/id";
 
 interface CapsuleContextValue {
   ready: boolean;
@@ -107,7 +108,7 @@ export function Providers({ children }: { children: ReactNode }) {
       setCapsules(next);
       setNotices((current) => [
         ...opened.map((capsule) => ({
-          id: crypto.randomUUID(),
+          id: newId(),
           capsuleId: capsule.id,
           title: capsule.title,
           at: Date.now(),

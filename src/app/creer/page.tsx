@@ -98,7 +98,7 @@ export default function CreatePage() {
         await putBlob(item.id, blob);
         media.push({ id: item.id, kind: item.kind, name: item.name, mime, stored: true });
       }
-      const id = crypto.randomUUID();
+      const id = newId();
       addCapsule({
         id,
         title: title.trim(),
