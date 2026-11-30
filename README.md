@@ -29,7 +29,7 @@
 
 ---
 
-## 🛠️ Stack Technique
+##  Stack Technique
 
 - **Framework** : [Next.js](https://nextjs.org/) (App Router, React 19)
 - **Langage** : [TypeScript](https://www.typescriptlang.org/)
@@ -76,7 +76,7 @@ npm start
 
 ---
 
-## 📂 Structure du Projet
+##  Structure du Projet
 
 ```
 Time_Capsule_Digital/
@@ -100,6 +100,6 @@ Time_Capsule_Digital/
 
 ---
 
-## 📄 Licence
+##  Licence
 
 Ce projet est sous licence MIT.
