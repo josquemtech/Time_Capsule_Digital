@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempora — Serveur en attente</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #05070f radial-gradient(circle at 50% 30%, rgba(243, 207, 122, 0.15), transparent 70%);
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #f6f8ff;
+      padding: 1.5rem;
+    }
+    .glass-box {
+      max-width: 520px;
+      width: 100%;
+      background: rgba(18, 27, 49, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 28px;
+      padding: 2.5rem;
+      text-align: center;
+      backdrop-filter: blur(24px);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+    .icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 1.5rem;
+      border-radius: 20px;
+      background: rgba(243, 207, 122, 0.15);
+      border: 1px solid rgba(243, 207, 122, 0.3);
+      display: grid;
+      place-items: center;
+      font-size: 1.8rem;
+    }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+      background: linear-gradient(135deg, #ffffff, #f3cf7a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p {
+      color: #a3b3cc;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 1.8rem;
+    }
+    .steps {
+      text-align: left;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 1.2rem;
+      margin-bottom: 1.8rem;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .steps ol { padding-left: 1.4rem; }
+    .steps li { margin-bottom: 0.5rem; }
+    .steps code {
+      background: rgba(243, 207, 122, 0.12);
+      color: #f3cf7a;
+      padding: 0.2rem 0.4rem;
+      border-radius: 6px;
+      font-size: 0.85em;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.6rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #fce38a, #f5af19);
+      color: #07090e;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+      box-shadow: 0 10px 25px rgba(245, 175, 25, 0.35);
+      transition: transform 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+  <div class="glass-box">
+    <div class="icon">⏳</div>
+    <h1>Tempora est prêt</h1>
+    <p>Le serveur d'application n'est pas encore en cours d'exécution en arrière-plan sur le port 3001.</p>
+    
+    <div class="steps">
+      <ol>
+        <li>Ouvrez le dossier <code>Time_Capsule_Digital</code></li>
+        <li>Double-cliquez sur <code>start.bat</code></li>
+        <li>Ou cliquez sur <strong>Start All</strong> dans Laragon</li>
+      </ol>
+    </div>
+
+    <button class="btn" onclick="window.location.reload()">
+      Actualiser la page ↻
+    </button>
+  </div>
+</body>
+</html>

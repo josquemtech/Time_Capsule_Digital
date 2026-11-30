@@ -67,6 +67,15 @@ npm run dev
 
 Rendez-vous sur [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
+### Lancer avec Laragon sous Windows
+
+Depuis le dossier du projet, double-cliquez sur `start.bat`. Il démarre le serveur de développement sur le port 3001, attend qu'il réponde, puis ouvre le site dans votre navigateur. Les changements de code sont visibles sans reconstruire le projet.
+
+- [http://Time_Capsule_Digital.test](http://Time_Capsule_Digital.test) via Laragon
+- [http://localhost:3001](http://localhost:3001) en accès direct
+
+Le domaine Laragon utilise le proxy Apache configuré dans `.htaccess`. Les journaux de démarrage se trouvent dans `C:\laragon\tmp\tempora`.
+
 ### Build de Production
 
 ```bash
