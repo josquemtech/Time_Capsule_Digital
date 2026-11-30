@@ -273,7 +273,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <span className="footer-dot" aria-hidden="true" />
             Stockage local · Aucun serveur
           </p>
-          <p>Tempora · Sépia, bleu nuit, or.</p>
+          <p>Tempora · Vos souvenirs, à votre rythme.</p>
         </footer>
 
         <nav className="dock" aria-label="Navigation principale">
