@@ -1,11 +1,11 @@
-# Tempora — Time Capsule Digital ⏳✨
+# Tempora — Time Capsule Digital 
 
 > **Un site interactif de mémoire personnelle et de capsules temporelles numériques.**
 > Scellez photos, messages personnels, audios et vidéos dans une interface *Liquid Glass* moderne et rétro-futuriste, pour ne les rouvrir qu'à une date précise dans le futur.
 
 ---
 
-## 🌟 Fonctionnalités Clés
+##  Fonctionnalités Clés
 
 - **Création de Capsule & Scellage** :
   - Dépôt multimédia par glisser-déposer (photos, enregistrements audio, musiques, vidéos et textes).
@@ -40,7 +40,7 @@
 
 ---
 
-## 🚀 Démarrage Rapide
+##  Démarrage Rapide
 
 ### Prérequis
 - [Node.js](https://nodejs.org/) (v20+ ou v22+)
